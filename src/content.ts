@@ -14,14 +14,14 @@ export const content: Record<
   }
 > = {
   fr: {
-    title: "Vous avez une idée ? Murmurez-la.",
+    title: "Vous avez une idée\u00a0? Murmurez-\u2060la.",
     subtitle:
-      "Programmez un rappel, ou laissez Murmur vous faire redécouvrir vos idées au bon moment. 100 % hors-ligne, sur votre téléphone. Rien n’est envoyé, rien n’est analysé.",
+      "Programmez un rappel, ou laissez Murmur vous faire redécouvrir vos idées au bon moment. 100\u00a0% hors-ligne, sur votre téléphone. Rien n’est envoyé, rien n’est analysé.",
     cta: "Télécharger l'APK",
     meta: "Android · gratuit",
     oldPhone: "Vieux téléphone (32 bits)",
     fromV1:
-      "Vous avez déjà la v1.0.0 ? Exportez vos idées dans ses paramètres et désinstallez-la avant d’installer celle-ci.",
+      "Vous avez déjà la v1.0.0\u00a0? Exportez vos idées dans ses paramètres et désinstallez-la avant d’installer celle-ci.",
     marquee: [
       "murmure ton idée",
       "tes mots restent à toi",
