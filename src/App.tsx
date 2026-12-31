@@ -25,12 +25,22 @@ export default function App() {
           <div className="mt-4 lg:mt-8">
             <DownloadButton href={site.apkUrl}>{t.cta}</DownloadButton>
           </div>
-          <p className="text-sm font-medium opacity-70 flex items-center gap-4">
+          <p className="text-sm font-medium opacity-70 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
             {t.meta}{" "}
+            <a
+              href={site.apk32Url}
+              download
+              className="transition hover:text-black"
+            >
+              {t.oldPhone}
+            </a>
             <a href={site.github} className="transition hover:text-black">
               GitHub
             </a>
             <span>{site.version}</span>
+          </p>
+          <p className="mx-auto max-w-sm text-sm font-medium opacity-70 lg:max-w-xl">
+            {t.fromV1}
           </p>
         </div>
       </CurvedPanel>

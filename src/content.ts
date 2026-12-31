@@ -8,6 +8,8 @@ export const content: Record<
     subtitle: string;
     cta: string;
     meta: string;
+    oldPhone: string;
+    fromV1: string;
     marquee: string[];
   }
 > = {
@@ -17,6 +19,9 @@ export const content: Record<
       "Programmez un rappel, ou laissez Murmur vous faire redécouvrir vos idées au bon moment. 100 % hors-ligne, sur votre téléphone. Rien n’est envoyé, rien n’est analysé.",
     cta: "Télécharger l'APK",
     meta: "Android · gratuit",
+    oldPhone: "Vieux téléphone (32 bits)",
+    fromV1:
+      "Vous avez déjà la v1.0.0 ? Exportez vos idées dans ses paramètres et désinstallez-la avant d’installer celle-ci.",
     marquee: [
       "murmure ton idée",
       "tes mots restent à toi",
@@ -30,6 +35,9 @@ export const content: Record<
       "Schedule a reminder, or let Murmur bring your ideas back to you at the right moment. 100% offline, on your phone. Nothing is sent, nothing is analyzed.",
     cta: "Download the APK",
     meta: "Android · free",
+    oldPhone: "Older phone (32-bit)",
+    fromV1:
+      "Already on v1.0.0? Export your ideas from its settings and uninstall it before installing this one.",
     marquee: [
       "whisper your idea",
       "your words stay yours",
